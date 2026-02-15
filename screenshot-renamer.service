@@ -1,0 +1,14 @@
+[Unit]
+Description=Screenshot Renamer Daemon
+After=graphical-session.target
+Wants=graphical-session.target
+
+[Service]
+Type=simple
+Environment=PYTHONUNBUFFERED=1
+ExecStart=__PYTHON_PATH__ __WATCHER_PATH__ --catch-up --watch
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

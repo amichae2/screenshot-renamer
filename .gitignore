@@ -1,0 +1,28 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+
+# Sensitive config (path relative to this repo, if present)
+.config/screenshot-renamer/config.json
+
+# Logs
+*.log
+
+# App tracking file
+renamed.json
+
+# Build/distribution artifacts
+dist/
+build/
+*.egg-info/

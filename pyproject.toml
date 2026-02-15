@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "screenshot-renamer"
+version = "0.1.0"
+description = "Rename screenshots automatically using Anthropic Claude."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+  { name = "screenshot-renamer contributors" }
+]
+dependencies = [
+  "inotify_simple>=1.3.5",
+  "Pillow>=10.0.0"
+]
+
+[project.scripts]
+screenshot-renamer = "screenshot_renamer.watcher:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
